@@ -5,7 +5,7 @@
       "id": "e1e8a5ca-f85b-43aa-89f3-fa0c28de6a60",
       "name": "Мерида Морграфт",
       "profile": "",
-      "post": ""
+      "post": "https://rave.dhog.org/viewtopic.php?p=42059#p42059"
     },
     {
       "id": "917a3522-e619-4383-8dd9-9f2ef325bf62",
@@ -29,7 +29,7 @@
       "id": "f3d7f215-8675-4438-9317-11afeb2c85ca",
       "name": "Каталина Вульф",
       "profile": "",
-      "post": ""
+      "post": "https://rave.dhog.org/viewtopic.php?p=42066#p42066"
     },
     {
       "id": "849a2972-a35f-4cb0-b4ab-8b376bb40678",
@@ -71,7 +71,13 @@
       "id": "a7e5e30f-9e6d-4276-9a01-260b4a9b7b0e",
       "name": "Gabriela Garcia-de-Nile",
       "profile": "",
-      "post": ""
+      "post": "https://rave.dhog.org/viewtopic.php?p=42079#p42079"
+    },
+    {
+      "id": "8153899e-689f-48f9-9f01-71c1dd4a587d",
+      "name": "Камилка Копилка",
+      "profile": "",
+      "post": "https://rave.dhog.org/viewtopic.php?p=42084#p42084"
     }
   ],
   "pets": [
@@ -80,7 +86,7 @@
       "ownerId": "e1e8a5ca-f85b-43aa-89f3-fa0c28de6a60",
       "name": "Рэй",
       "caught": "2026-12-03",
-      "portrait": "https://raven-hd.github.io/growables/fireflies/assets/fly_0.webp",
+      "portrait": "https://raven-hd.github.io/growables/fireflies/assets/small/I/ff_sky.webp",
       "kind": "astronomer",
       "works": [
         {
@@ -228,14 +234,33 @@
       "ownerId": "f3d7f215-8675-4438-9317-11afeb2c85ca",
       "name": "Пряникс",
       "caught": "2026-12-03",
-      "portrait": "https://raven-hd.github.io/growables/fireflies/assets/fly_0.webp",
-      "kind": "neutral",
-      "works": [],
+      "portrait": "https://raven-hd.github.io/growables/fireflies/assets/small/II/ff_cornflower.webp",
+      "kind": "fairytale",
+      "works": [
+        {
+          "id": "5ca47c66-f0e2-4972-b5d5-3550d5b77082",
+          "stage": 0,
+          "task": 0,
+          "date": "2026-12-04",
+          "link": "https://rave.dhog.org/viewtopic.php?p=42078#p42078",
+          "norm": "https://rave.dhog.org/post/42078"
+        }
+      ],
       "transitions": [],
       "history": [
         {
           "date": "2026-12-03",
           "text": "Светлячок пойман на пасеке."
+        },
+        {
+          "date": "2026-12-04",
+          "text": "Определена разновидность: Сказочный.",
+          "type": "kind"
+        },
+        {
+          "date": "2026-12-04",
+          "text": "Принято: Напишите отзыв в Литературный клуб.",
+          "workId": "5ca47c66-f0e2-4972-b5d5-3550d5b77082"
         }
       ],
       "bag": []
@@ -348,6 +373,53 @@
       "ownerId": "a7e5e30f-9e6d-4276-9a01-260b4a9b7b0e",
       "name": "Леголас",
       "caught": "2026-12-04",
+      "portrait": "https://raven-hd.github.io/growables/fireflies/assets/small/III/ff_sage.webp",
+      "initialPortrait": "https://raven-hd.github.io/growables/fireflies/assets/fly_0.webp",
+      "kind": "garden",
+      "works": [
+        {
+          "id": "5b874e23-48a5-4f5f-affd-d28eda23c724",
+          "stage": 0,
+          "task": 0,
+          "date": "2026-12-04",
+          "link": "https://rave.dhog.org/viewtopic.php?p=42081#p42081",
+          "norm": "https://rave.dhog.org/post/42081"
+        }
+      ],
+      "transitions": [
+        {
+          "stage": 1,
+          "date": "2026-12-04"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-04",
+          "text": "Светлячок пойман на пасеке."
+        },
+        {
+          "date": "2026-12-04",
+          "text": "Определена разновидность: Житель сада.",
+          "type": "kind"
+        },
+        {
+          "date": "2026-12-04",
+          "text": "Принято: РПГ-пост об уходе за цветком или фруктом в саду. От 1000 знаков.",
+          "workId": "5b874e23-48a5-4f5f-affd-d28eda23c724"
+        },
+        {
+          "date": "2026-12-04",
+          "text": "Завершена I стадия.",
+          "transition": 1
+        }
+      ],
+      "bag": []
+    },
+    {
+      "id": "961fdfff-df2c-4ff4-9d5c-e109794c1419",
+      "ownerId": "8153899e-689f-48f9-9f01-71c1dd4a587d",
+      "name": "Неофея",
+      "caught": "2026-12-05",
       "portrait": "https://raven-hd.github.io/growables/fireflies/assets/fly_0.webp",
       "initialPortrait": "https://raven-hd.github.io/growables/fireflies/assets/fly_0.webp",
       "kind": "neutral",
@@ -355,7 +427,7 @@
       "transitions": [],
       "history": [
         {
-          "date": "2026-12-04",
+          "date": "2026-12-05",
           "text": "Светлячок пойман на пасеке."
         }
       ],
