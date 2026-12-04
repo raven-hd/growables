@@ -321,14 +321,69 @@
       "ownerId": "93274f6b-2073-48d3-92a6-97f27b7e4be8",
       "name": "Светозар",
       "caught": "2026-12-03",
-      "portrait": "https://raven-hd.github.io/growables/fireflies/assets/fly_0.webp",
-      "kind": "neutral",
-      "works": [],
-      "transitions": [],
+      "portrait": "https://raven-hd.github.io/growables/fireflies/assets/small/II/ff_amethyst.webp",
+      "kind": "creator",
+      "works": [
+        {
+          "id": "0a683cf3-f9cd-4070-a148-ca061bd94f14",
+          "stage": 0,
+          "task": 0,
+          "date": "2026-12-04",
+          "link": "https://rave.dhog.org/viewtopic.php?p=42082#p42082",
+          "norm": "https://rave.dhog.org/post/42082"
+        },
+        {
+          "id": "6c8f741b-3c68-4525-b05d-9142d35f8cea",
+          "stage": 0,
+          "task": 0,
+          "date": "2026-12-04",
+          "link": "",
+          "norm": ""
+        },
+        {
+          "id": "1651b325-e86b-4040-a6fe-b69cfe2e96cd",
+          "stage": 0,
+          "task": 0,
+          "date": "2026-12-04",
+          "link": "",
+          "norm": ""
+        }
+      ],
+      "transitions": [
+        {
+          "stage": 1,
+          "date": "2026-12-04"
+        }
+      ],
       "history": [
         {
           "date": "2026-12-03",
           "text": "Светлячок пойман на пасеке."
+        },
+        {
+          "date": "2026-12-04",
+          "text": "Определена разновидность: Созидатель.",
+          "type": "kind"
+        },
+        {
+          "date": "2026-12-04",
+          "text": "Принято: Опубликуйте 3 рисунка, DIY, рукоделие или писательские работы в Арт-студии (можно комбинировать).",
+          "workId": "0a683cf3-f9cd-4070-a148-ca061bd94f14"
+        },
+        {
+          "date": "2026-12-04",
+          "text": "Принято: Опубликуйте 3 рисунка, DIY, рукоделие или писательские работы в Арт-студии (можно комбинировать).",
+          "workId": "6c8f741b-3c68-4525-b05d-9142d35f8cea"
+        },
+        {
+          "date": "2026-12-04",
+          "text": "Принято: Опубликуйте 3 рисунка, DIY, рукоделие или писательские работы в Арт-студии (можно комбинировать).",
+          "workId": "1651b325-e86b-4040-a6fe-b69cfe2e96cd"
+        },
+        {
+          "date": "2026-12-04",
+          "text": "Завершена I стадия.",
+          "transition": 1
         }
       ],
       "bag": []
