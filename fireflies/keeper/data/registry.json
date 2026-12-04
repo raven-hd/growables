@@ -228,14 +228,33 @@
       "ownerId": "f3d7f215-8675-4438-9317-11afeb2c85ca",
       "name": "Пряникс",
       "caught": "2026-12-03",
-      "portrait": "https://raven-hd.github.io/growables/fireflies/assets/fly_0.webp",
-      "kind": "neutral",
-      "works": [],
+      "portrait": "https://raven-hd.github.io/growables/fireflies/assets/small/II/ff_cornflower.webp",
+      "kind": "fairytale",
+      "works": [
+        {
+          "id": "5ca47c66-f0e2-4972-b5d5-3550d5b77082",
+          "stage": 0,
+          "task": 0,
+          "date": "2026-12-04",
+          "link": "https://rave.dhog.org/viewtopic.php?p=42078#p42078",
+          "norm": "https://rave.dhog.org/post/42078"
+        }
+      ],
       "transitions": [],
       "history": [
         {
           "date": "2026-12-03",
           "text": "Светлячок пойман на пасеке."
+        },
+        {
+          "date": "2026-12-04",
+          "text": "Определена разновидность: Сказочный.",
+          "type": "kind"
+        },
+        {
+          "date": "2026-12-04",
+          "text": "Принято: Напишите отзыв в Литературный клуб.",
+          "workId": "5ca47c66-f0e2-4972-b5d5-3550d5b77082"
         }
       ],
       "bag": []
