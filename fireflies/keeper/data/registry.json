@@ -72,6 +72,12 @@
       "name": "Gabriela Garcia-de-Nile",
       "profile": "",
       "post": "https://rave.dhog.org/viewtopic.php?p=42079#p42079"
+    },
+    {
+      "id": "8153899e-689f-48f9-9f01-71c1dd4a587d",
+      "name": "Камилка Копилка",
+      "profile": "",
+      "post": "https://rave.dhog.org/viewtopic.php?p=42084#p42084"
     }
   ],
   "pets": [
@@ -405,6 +411,24 @@
           "date": "2026-12-04",
           "text": "Завершена I стадия.",
           "transition": 1
+        }
+      ],
+      "bag": []
+    },
+    {
+      "id": "961fdfff-df2c-4ff4-9d5c-e109794c1419",
+      "ownerId": "8153899e-689f-48f9-9f01-71c1dd4a587d",
+      "name": "Неофея",
+      "caught": "2026-12-05",
+      "portrait": "https://raven-hd.github.io/growables/fireflies/assets/fly_0.webp",
+      "initialPortrait": "https://raven-hd.github.io/growables/fireflies/assets/fly_0.webp",
+      "kind": "neutral",
+      "works": [],
+      "transitions": [],
+      "history": [
+        {
+          "date": "2026-12-05",
+          "text": "Светлячок пойман на пасеке."
         }
       ],
       "bag": []
