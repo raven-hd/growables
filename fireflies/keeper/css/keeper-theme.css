@@ -1,0 +1,270 @@
+body.keeper-page{color-scheme:dark;--bg:#181f24;--panel:#252e34;--line:#55564c;--gold:#e5c99e;--muted:#a9b5b7}
+.keeper-workspace *{box-sizing:border-box}
+.keeper-workspace{max-width:1220px;margin:auto;padding:28px 20px}
+.keeper-workspace header{border-bottom:1px solid var(--line);margin-bottom:18px}
+.keeper-workspace h1,body.keeper-page .owner-dialog h1,.keeper-workspace h2,body.keeper-page .owner-dialog h2,.keeper-workspace h3,body.keeper-page .owner-dialog h3{font-family:Georgia,serif;color:var(--gold);font-weight:normal;margin:8px 0 12px}
+.keeper-workspace h1,body.keeper-page .owner-dialog h1{font-size:36px}
+.keeper-workspace h2,body.keeper-page .owner-dialog h2{font-size:24px}
+.keeper-workspace small,body.keeper-page .owner-dialog small,.keeper-workspace .muted,body.keeper-page .owner-dialog .muted{color:var(--muted)}
+.keeper-workspace header small{letter-spacing:.13em;color:#ba9868}
+.keeper-workspace nav,.keeper-workspace .actions,body.keeper-page .owner-dialog .actions,.keeper-workspace .line,body.keeper-page .owner-dialog .line{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.keeper-workspace nav{margin-bottom:18px}
+.keeper-workspace button,body.keeper-page .owner-dialog button,.keeper-workspace input,body.keeper-page .owner-dialog input,.keeper-workspace select,body.keeper-page .owner-dialog select,.keeper-workspace textarea,body.keeper-page .owner-dialog textarea{font:inherit;color:inherit;background:#20282d;border:1px solid #59605c;border-radius:4px;padding:8px 11px}
+.keeper-workspace button,body.keeper-page .owner-dialog button{cursor:pointer;color:var(--gold)}
+.keeper-workspace button:hover,body.keeper-page .owner-dialog button:hover,.keeper-workspace button.active,body.keeper-page .owner-dialog button.active{background:#41463e;border-color:#ba9868}
+.keeper-workspace button:disabled,body.keeper-page .owner-dialog button:disabled{opacity:.35;cursor:default}
+.keeper-workspace input,body.keeper-page .owner-dialog input,.keeper-workspace select,body.keeper-page .owner-dialog select,.keeper-workspace textarea,body.keeper-page .owner-dialog textarea{width:100%}
+.keeper-workspace input[type=checkbox],body.keeper-page .owner-dialog input[type=checkbox]{width:auto}
+.keeper-workspace textarea,body.keeper-page .owner-dialog textarea{min-height:130px;resize:vertical}
+.keeper-workspace label,body.keeper-page .owner-dialog label{display:block;color:var(--muted);margin:8px 0}
+.keeper-workspace label input,body.keeper-page .owner-dialog label input,.keeper-workspace label select,body.keeper-page .owner-dialog label select{display:block;margin-top:4px}
+.keeper-workspace .panel{background:var(--panel);border:1px solid var(--line);border-radius:5px;padding:18px;margin:12px 0}
+.keeper-workspace .layout{display:grid;grid-template-columns: minmax(0,1fr) minmax(0,1fr);gap:16px;align-items:start}
+.keeper-workspace .owner{border-top:1px solid var(--line);padding:12px 0}
+.keeper-workspace .pet,.keeper-workspace .task{display:flex;align-items:center;gap:8px;padding:7px 0}
+.keeper-workspace .grow,body.keeper-page .owner-dialog .grow{flex:1;min-width:0}
+.keeper-workspace .pet button{min-width:70px}
+.keeper-workspace .track{height:6px;background:#ffffff16;border-radius:2px;overflow:hidden}
+.keeper-workspace .track span{display:block;height:100%;background:var(--accent,#ba9868)}
+.keeper-workspace .segments{display:flex;gap:4px}
+.keeper-workspace .segments .track{flex:1}
+.keeper-workspace .done{color:var(--accent);opacity:.62}
+.keeper-workspace .primary,body.keeper-page .owner-dialog .primary{background:#484b3d;border-color:#ba9868}
+.keeper-workspace .warn,body.keeper-page .owner-dialog .warn{color:#e6b28b}
+.keeper-workspace #notice{min-height:24px;color:var(--gold)}
+.keeper-workspace .portrait{width:110px;height:110px;object-fit:contain}
+.keeper-workspace .choices{display:flex;gap:8px;flex-wrap:wrap}
+.keeper-workspace .choices button{padding:4px}
+.keeper-workspace .choices img{width:90px;height:90px;object-fit:contain}
+.keeper-workspace .preview{border:1px solid #827451;padding:14px;background:#22282c}
+.keeper-workspace .preview .line{flex-wrap:nowrap}
+.keeper-workspace .preview h2{margin:0}
+.keeper-workspace .preview .portrait{width:34%;height:130px}
+.keeper-workspace .preview .meta{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.keeper-workspace .preview .meta small{display:block}
+.keeper-workspace .stat{font-size:26px;color:var(--gold)}
+.keeper-workspace details{border-bottom:1px solid #ffffff15;padding:8px 0}
+.keeper-workspace summary{cursor:pointer;color:var(--gold)}
+.keeper-workspace a{color:var(--gold)}
+@media (max-width:750px){.keeper-workspace .layout{grid-template-columns:1fr}
+.keeper-workspace{padding:16px 10px}
+.keeper-workspace .panel{padding:12px}}
+.keeper-workspace{max-width:980px;padding:20px 18px}
+.keeper-workspace header{position:relative;padding:0 0 12px;margin:0 0 10px}
+.keeper-workspace header small{font-size:10px}
+.keeper-workspace h1,body.keeper-page .owner-dialog h1{font-size:27px;margin:3px 0}
+.keeper-workspace h2,body.keeper-page .owner-dialog h2{font-size:21px;margin:0 0 10px}
+.keeper-workspace h3,body.keeper-page .owner-dialog h3{font-size:17px;margin:0 0 10px}
+.keeper-workspace header .head-tools{position:absolute;right:0;bottom:12px;display:flex;align-items:center;gap:8px}
+.keeper-workspace #syncBadge{font-size:11px}
+.keeper-workspace #syncBadge.connected{color:#a5c18a}
+.keeper-workspace #settingsOpen{font-size:19px;padding:2px 8px}
+.keeper-workspace nav{gap:4px;margin-bottom:8px}
+.keeper-workspace nav button{background:transparent;border-color:transparent;padding:6px 12px}
+.keeper-workspace nav button.active{border-color:#827451}
+.keeper-workspace button,body.keeper-page .owner-dialog button,.keeper-workspace input,body.keeper-page .owner-dialog input,.keeper-workspace select,body.keeper-page .owner-dialog select,.keeper-workspace textarea,body.keeper-page .owner-dialog textarea{padding:6px 9px;border-radius:4px}
+.keeper-workspace #notice{min-height:0;font-size:12px}
+.keeper-workspace #notice:not(:empty){padding:6px 0}
+.keeper-workspace .panel{padding:12px;margin:8px 0;background:#252e34;border-color:#414c4e}
+.keeper-workspace .layout{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:10px}
+.keeper-workspace label,body.keeper-page .owner-dialog label{margin:6px 0;font-size:12px}
+.keeper-workspace label input,body.keeper-page .owner-dialog label input,.keeper-workspace label select,body.keeper-page .owner-dialog label select{margin-top:3px;font-size:13px}
+.keeper-workspace .section-head{display:flex;align-items:baseline;justify-content:space-between;gap:8px}
+.keeper-workspace .registry-tools{margin:9px 0 0;justify-content:space-between}
+.keeper-workspace .registry-tools button{font-size:12px}
+.keeper-workspace .empty-search{padding:22px 4px 12px;color:var(--muted);font-size:13px}
+.keeper-workspace .owner{padding:9px 0 3px}
+.keeper-workspace .owner h3{margin:0 0 4px}
+.keeper-workspace .pet,.keeper-workspace .task{padding:4px 0;gap:7px}
+.keeper-workspace .pet button{min-width:0;font-size:12px}
+.keeper-workspace .pet small{margin-left:5px}
+.keeper-workspace .report-fields{display:grid;grid-template-columns:130px 1fr;gap:8px}
+.keeper-workspace .task button{padding:1px 9px}
+.keeper-workspace .task{font-size:13px}
+.keeper-workspace .preview{padding:10px}
+.keeper-workspace .preview .portrait{height:105px}
+.keeper-workspace .preview .meta{gap:5px}
+.keeper-workspace .preview .meta small{font-size:11px}
+.keeper-workspace .preview p{margin:8px 0}
+.keeper-workspace .portrait{width:80px;height:80px}
+.keeper-workspace .choices img{width:70px;height:70px}
+.keeper-workspace .secondary-panel summary{font-family:Georgia,serif;font-size:17px}
+.keeper-workspace .code-details{margin:4px 0 8px}
+.keeper-workspace .code-details textarea{min-height:100px}
+.keeper-workspace .kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:8px 0}
+.keeper-workspace .kpi{padding:10px 12px;border:1px solid #414c4e;background:var(--panel);border-radius:5px}
+.keeper-workspace .kpi strong{display:block;color:var(--gold);font:28px Georgia,serif;margin-top:3px}
+.keeper-workspace .stats-grid{display:grid;grid-template-columns:1.15fr 1fr;gap:10px}
+.keeper-workspace .barrow{display:grid;grid-template-columns:minmax(100px,1fr) minmax(55px,1fr) 24px;align-items:center;gap:8px;font-size:12px;padding:6px 0}
+.keeper-workspace .barrow b{text-align:right;font-weight:normal}
+.keeper-workspace .statbar{height:7px;background:#ffffff0d;border-radius:2px;overflow:hidden}
+.keeper-workspace .statbar span{display:block;height:100%}
+.keeper-workspace .ring{width:116px;height:116px;margin:8px auto 14px;border-radius:50%;background:conic-gradient(#a5c18a var(--rate),#ffffff12 0);position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;isolation:isolate}
+.keeper-workspace .ring:before{content:"";position:absolute;inset:9px;border-radius:50%;background:var(--panel);z-index:-1}
+.keeper-workspace .ring strong{font:26px Georgia,serif;color:var(--gold)}
+.keeper-workspace .stat-legend{display:grid;grid-template-columns:1fr auto;gap:4px;font-size:12px}
+.keeper-workspace .stat-legend b{font-weight:normal;color:var(--gold)}
+.keeper-workspace #github[hidden]{display:none}
+.keeper-workspace #github p{margin:6px 0}
+.keeper-workspace hr,body.keeper-page .owner-dialog hr{border:0;border-top:1px solid #ffffff18}
+@media (max-width:680px){.keeper-workspace{padding:12px}
+.keeper-workspace header .head-tools{position:static;justify-content:flex-end;margin-top:4px}
+.keeper-workspace h1,body.keeper-page .owner-dialog h1{font-size:24px}
+.keeper-workspace .layout,.keeper-workspace .stats-grid{grid-template-columns:1fr}
+.keeper-workspace .kpis{grid-template-columns:repeat(2,1fr)}
+.keeper-workspace .section-head{flex-wrap:wrap}
+.keeper-workspace .report-fields{grid-template-columns:1fr}
+.keeper-workspace .registry-tools{align-items:flex-start}
+.keeper-workspace .searchbar input{min-width:160px}
+.keeper-workspace .barrow{grid-template-columns:minmax(90px,1fr) 1fr 24px}}
+.keeper-workspace{width:100%;min-width:0}
+.keeper-workspace header{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:3px 14px;align-items:center}
+.keeper-workspace header>small{grid-column:1/-1}
+.keeper-workspace header h1{min-width:0;overflow-wrap:anywhere}
+.keeper-workspace header .head-tools{position:static;flex-wrap:wrap;justify-content:flex-end;min-width:0}
+.keeper-workspace nav,.keeper-workspace .actions,body.keeper-page .owner-dialog .actions,.keeper-workspace .line,body.keeper-page .owner-dialog .line,.keeper-workspace .owner-heading{flex-wrap:wrap;gap:8px}
+.keeper-workspace button,body.keeper-page .owner-dialog button,.keeper-workspace input,body.keeper-page .owner-dialog input,.keeper-workspace select,body.keeper-page .owner-dialog select,.keeper-workspace textarea,body.keeper-page .owner-dialog textarea{max-width:100%;min-width:0}
+.keeper-workspace button,body.keeper-page .owner-dialog button{white-space:normal;overflow-wrap:anywhere}
+.keeper-workspace input,body.keeper-page .owner-dialog input,.keeper-workspace textarea,body.keeper-page .owner-dialog textarea,.keeper-workspace select,body.keeper-page .owner-dialog select{min-width:0}
+.keeper-workspace .searchbar{display:grid;grid-template-columns:minmax(0,1fr) minmax(100px,auto);align-items:center}
+.keeper-workspace .searchbar input{min-width:0!important}
+.keeper-workspace .searchbar select{width:100%!important}
+.keeper-workspace .layout>div,.keeper-workspace .panel,.keeper-workspace .stats-grid>div,.keeper-workspace .preview .grow{min-width:0}
+.keeper-workspace .section-head{flex-wrap:wrap}
+.keeper-workspace .owner-heading{display:flex;align-items:center;justify-content:space-between;margin-bottom:4px}
+.keeper-workspace .owner-heading h3{margin:0;min-width:0;overflow-wrap:anywhere}
+.keeper-workspace .owner-heading .actions{margin-left:auto}
+.keeper-workspace .pet,.keeper-workspace .task{min-width:0}
+.keeper-workspace .pet .grow,.keeper-workspace .task .grow,.keeper-workspace .preview .meta>div,.keeper-workspace .line small,body.keeper-page .owner-dialog .line small{overflow-wrap:anywhere}
+.keeper-workspace .pet button,.keeper-workspace .task button{flex-shrink:0}
+.keeper-workspace .preview .meta{grid-template-columns:repeat(2,minmax(0,1fr))}
+.keeper-workspace .preview .portrait{flex-shrink:0}
+.keeper-workspace .barrow>span{overflow-wrap:anywhere}
+.keeper-workspace .small-link{font-size:12px;text-decoration:none;padding:4px 6px}
+.keeper-workspace .icon-button{padding:2px 8px;min-height:28px}
+body.keeper-page .owner-dialog{width:min(460px,calc(100% - 24px));max-width:100%;background:var(--panel);color:#e5e1d7;border:1px solid var(--line);border-radius:5px;padding:16px}
+body.keeper-page .owner-dialog::backdrop{background:#0009}
+body.keeper-page .owner-dialog p{margin:8px 0}
+body.keeper-page .owner-dialog form{min-width:0}
+body.keeper-page .owner-dialog .actions{margin-top:12px}
+.keeper-workspace .report-fields{grid-template-columns:minmax(0,130px) minmax(0,1fr)}
+@media (max-width:680px){.keeper-workspace header{grid-template-columns:minmax(0,1fr)}
+.keeper-workspace header .head-tools{justify-content:flex-start;margin:0}
+.keeper-workspace .report-fields{grid-template-columns:minmax(0,1fr)}
+.keeper-workspace .preview .meta{grid-template-columns:repeat(2,minmax(0,1fr))}
+.keeper-workspace .registry-tools small{width:100%}
+.keeper-workspace .pet small{display:block;margin-left:0}
+.keeper-workspace .kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:360px){.keeper-workspace .searchbar{grid-template-columns:minmax(0,1fr)}
+.keeper-workspace .preview .line{flex-wrap:wrap}
+.keeper-workspace .preview .portrait{width:100%;height:90px}
+.keeper-workspace .preview .grow{flex-basis:100%}
+.keeper-workspace .owner-heading .actions{margin-left:0}}
+.keeper-workspace .pet-edit-head h2{margin:0;min-width:0;overflow-wrap:anywhere}
+body.keeper-page .pet-admin .danger{color:#e5a2a2;border-color:#946363}
+body.keeper-page .pet-admin hr{margin:12px 0}
+body.keeper-page .pet-admin .section-head{display:flex;justify-content:space-between;align-items:center;gap:8px}
+body.keeper-page .pet-admin .actions{flex-wrap:wrap}
+/* Ravenclaw palette; only the keeper workspace is restyled. */
+body.keeper-page{--panel:#1b304d;--line:#404a5b;--gold:#ebcea7;--muted:#a9bacc;--bg:#15273f;color-scheme:dark;}
+body.keeper-page .content.keeper-content{padding:10px 12px 20px;}
+.keeper-workspace{max-width:none;padding:0;color:#cdc0ae;font:14px/1.5 "Open Sans","Segoe UI",Tahoma,sans-serif;}
+.keeper-workspace .keeper-header{padding:8px 0 16px;border-bottom:1px solid #786345;}
+.keeper-workspace .keeper-header h1{font-family:Romul,Georgia,serif;font-size:clamp(20px,3vw,27px);letter-spacing:.5px;}
+.keeper-workspace h2,.keeper-workspace h3,.keeper-workspace .secondary-panel summary{font-family:Romul,Georgia,serif;}
+.keeper-workspace .panel,.keeper-workspace .kpi{background:#203756;border:1px solid #404a5b;border-radius:3px;}
+.keeper-workspace button,.keeper-workspace input,.keeper-workspace select,.keeper-workspace textarea,body.keeper-page .owner-dialog button,body.keeper-page .owner-dialog input,body.keeper-page .owner-dialog select{background:#15273f;border-color:#48576a;border-radius:3px;}
+.keeper-workspace button:hover,.keeper-workspace button.active,body.keeper-page .owner-dialog button:hover{background:#304764;border-color:#ba9868;}
+.keeper-workspace .primary,body.keeper-page .owner-dialog .primary{background:#35465c;border-color:#ba9868;color:#ebcea7;}
+.keeper-workspace #nav{border-bottom:1px solid #404a5b;gap:4px;padding-bottom:7px;}
+.keeper-workspace #nav button{background:transparent;border-color:transparent;}
+.keeper-workspace #nav button.active{background:#23385a;border-color:#ba9868;}
+.keeper-workspace .preview{background:#22282c;}
+.keeper-workspace .preview p,.keeper-workspace .panel p{margin:8px 0;}
+.keeper-workspace .panel hr{margin:10px 0;}
+.keeper-workspace .task{line-height:1.45;}
+.keeper-workspace #notice:empty{display:none;}
+.keeper-workspace :focus-visible,body.keeper-page .owner-dialog :focus-visible{outline:2px solid #ba9868;outline-offset:2px;}
+body.keeper-page .owner-dialog{margin:auto;color:#cdc0ae;}
+@media(max-width:680px){body.keeper-page .content.keeper-content{padding:4px 0 12px;}.keeper-workspace{padding:0;}.keeper-workspace .panel{padding:10px;}.keeper-workspace .keeper-header h1{font-size:21px;}}
+
+/* Compact navigation and banner fallback */
+body.keeper-page .site-header{background:#15273f;}
+body.keeper-page .head-banner::after{border-color:transparent;}
+.keeper-workspace #nav{align-items:center;margin-bottom:12px;gap:4px;padding-bottom:8px;}
+.keeper-workspace #nav #settingsOpen{margin-left:auto;border:1px solid #48576a;font-size:18px;line-height:1;padding:8px 10px;}
+.keeper-workspace #nav #settingsOpen.active{border-color:#ba9868;}
+.keeper-workspace #syncBadge[hidden]{display:none!important;}
+.keeper-workspace #list:empty{display:none;}
+.keeper-workspace #save{margin-top:10px;}
+.keeper-workspace .edit-dirty{margin:0 0 8px;}
+
+/* Original forum SVG ornaments, served locally. */
+body.keeper-page .breadcrumb a{color:#BA9868;}
+body.keeper-page .breadcrumb a:hover{color:#EBCEA7;opacity:1;}
+body.keeper-page:not(.preview-mode) .outer-border {
+    background-image: url('../assets/rave-wrap-star.svg'), url('../assets/rave-wrap-star.svg'), url('../assets/rave-wrap-star.svg'), url('../assets/rave-wrap-star.svg'),
+
+                radial-gradient(circle at 0 0,
+                    transparent calc(var(--cg) - var(--bw)),
+                    var(--bc) calc(var(--cg) - var(--bw)) var(--cg),
+                    transparent var(--cg)),
+                radial-gradient(circle at 100% 0,
+                    transparent calc(var(--cg) - var(--bw)),
+                    var(--bc) calc(var(--cg) - var(--bw)) var(--cg),
+                    transparent var(--cg)),
+                radial-gradient(circle at 100% 100%,
+                    transparent calc(var(--cg) - var(--bw)),
+                    var(--bc) calc(var(--cg) - var(--bw)) var(--cg),
+                    transparent var(--cg)),
+                radial-gradient(circle at 0 100%,
+                    transparent calc(var(--cg) - var(--bw)),
+                    var(--bc) calc(var(--cg) - var(--bw)) var(--cg),
+                    transparent var(--cg)),
+
+                linear-gradient(var(--bc), var(--bc)),
+                linear-gradient(var(--bc), var(--bc)),
+                linear-gradient(var(--bc), var(--bc)),
+                linear-gradient(var(--bc), var(--bc)),
+
+                radial-gradient(circle at 0 0,
+                    transparent calc(var(--cg2) - var(--bw2)),
+                    var(--bc2) calc(var(--cg2) - var(--bw2)) var(--cg2),
+                    transparent var(--cg2)),
+                radial-gradient(circle at 100% 0,
+                    transparent calc(var(--cg2) - var(--bw2)),
+                    var(--bc2) calc(var(--cg2) - var(--bw2)) var(--cg2),
+                    transparent var(--cg2)),
+                radial-gradient(circle at 100% 100%,
+                    transparent calc(var(--cg2) - var(--bw2)),
+                    var(--bc2) calc(var(--cg2) - var(--bw2)) var(--cg2),
+                    transparent var(--cg2)),
+                radial-gradient(circle at 0 100%,
+                    transparent calc(var(--cg2) - var(--bw2)),
+                    var(--bc2) calc(var(--cg2) - var(--bw2)) var(--cg2),
+                    transparent var(--cg2)),
+
+                linear-gradient(var(--bc2), var(--bc2)),
+                linear-gradient(var(--bc2), var(--bc2)),
+                linear-gradient(var(--bc2), var(--bc2)),
+                linear-gradient(var(--bc2), var(--bc2)),
+
+                linear-gradient(var(--forum-wrap-bg), var(--forum-wrap-bg));
+}
+body.keeper-page .head-banner::after{border-image-source:url('../assets/inner-border-latest.svg');border-image-slice:32;border-image-repeat:stretch;border-image-width:var(--rave-frame-border-width);}
+
+/* Unified breadcrumb links and understated section tabs. */
+body.keeper-page .breadcrumb a,
+body.keeper-page .breadcrumb a .breadcrumb-cur,
+body.keeper-page .breadcrumb a i,
+body.keeper-page .breadcrumb > .breadcrumb-cur {color:#BA9868;}
+body.keeper-page .breadcrumb a:hover,
+body.keeper-page .breadcrumb a:hover .breadcrumb-cur,
+body.keeper-page .breadcrumb a:hover i {color:#EBCEA7;opacity:1;}
+.keeper-workspace #nav {gap:8px;padding-bottom:0;align-items:stretch;}
+.keeper-workspace #nav button[data-page] {border:0;border-bottom:2px solid transparent;border-radius:0;background:transparent;padding:10px 14px 12px;color:#BA9868;box-shadow:none;}
+.keeper-workspace #nav button[data-page]:hover {color:#EBCEA7;background:rgba(35,56,90,.35);}
+.keeper-workspace #nav button[data-page].active {color:#EBCEA7;border-bottom-color:#BA9868;background:transparent;}
+.keeper-workspace #nav #settingsOpen {align-self:center;border:0;background:transparent;color:#BA9868;}
+.keeper-workspace #nav #settingsOpen:hover,.keeper-workspace #nav #settingsOpen.active {color:#EBCEA7;background:rgba(35,56,90,.35);}
+@media(max-width:480px){.keeper-workspace #nav{gap:2px;}.keeper-workspace #nav button[data-page]{padding:9px 7px;font-size:12px;}}
