@@ -1,0 +1,17 @@
+{
+  "base": "https://raven-hd.github.io/growables/fireflies/assets/",
+  "known": [
+    "medium/I"
+  ],
+  "candidates": [
+    "small/I",
+    "small/II",
+    "small/III",
+    "medium/I",
+    "medium/II",
+    "medium/III",
+    "large/I",
+    "large/II",
+    "large/III"
+  ]
+}
