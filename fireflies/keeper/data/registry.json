@@ -1,1 +1,288 @@
-{"version":1,"owners":[],"pets":[]}
+{
+  "version": 1,
+  "owners": [
+    {
+      "id": "e1e8a5ca-f85b-43aa-89f3-fa0c28de6a60",
+      "name": "Мерида Морграфт",
+      "profile": "",
+      "post": ""
+    },
+    {
+      "id": "917a3522-e619-4383-8dd9-9f2ef325bf62",
+      "name": "Хелена Кейн",
+      "profile": "",
+      "post": ""
+    },
+    {
+      "id": "12722057-8b71-4897-918c-50344080bd63",
+      "name": "Блейк Эллингтон",
+      "profile": "",
+      "post": ""
+    },
+    {
+      "id": "6dc8b693-76e1-49bb-8088-7dc42a44cb9d",
+      "name": "Julietta Helwell-de-Kur",
+      "profile": "",
+      "post": ""
+    },
+    {
+      "id": "f3d7f215-8675-4438-9317-11afeb2c85ca",
+      "name": "Каталина Вульф",
+      "profile": "",
+      "post": ""
+    },
+    {
+      "id": "849a2972-a35f-4cb0-b4ab-8b376bb40678",
+      "name": "Айлин Берг",
+      "profile": "",
+      "post": ""
+    },
+    {
+      "id": "f6bc5374-ae29-4edf-b2c6-79b0ec0805a2",
+      "name": "Беата ЛаВей",
+      "profile": "",
+      "post": ""
+    },
+    {
+      "id": "329e43ac-da66-4237-bc1a-7eb4edd3c2e8",
+      "name": "Ананель Коваль",
+      "profile": "",
+      "post": ""
+    },
+    {
+      "id": "93274f6b-2073-48d3-92a6-97f27b7e4be8",
+      "name": "Теа Старлайт",
+      "profile": "",
+      "post": ""
+    },
+    {
+      "id": "2351b77b-dbde-4717-abd6-a20314aa86a0",
+      "name": "Кевин Хоукинс",
+      "profile": "",
+      "post": ""
+    }
+  ],
+  "pets": [
+    {
+      "id": "6a63385d-ce40-4174-bfd1-cbc2d5601ff9",
+      "ownerId": "e1e8a5ca-f85b-43aa-89f3-fa0c28de6a60",
+      "name": "Рэй",
+      "caught": "2026-12-03",
+      "portrait": "https://raven-hd.github.io/growables/fireflies/assets/fly_0.webp",
+      "kind": "neutral",
+      "works": [],
+      "transitions": [],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "text": "Светлячок пойман на пасеке."
+        }
+      ],
+      "bag": []
+    },
+    {
+      "id": "555d50ee-77cf-47d9-a324-2fa7fba2a88e",
+      "ownerId": "917a3522-e619-4383-8dd9-9f2ef325bf62",
+      "name": "Вжик",
+      "caught": "2026-12-03",
+      "portrait": "https://raven-hd.github.io/growables/fireflies/assets/fly_0.webp",
+      "kind": "neutral",
+      "works": [],
+      "transitions": [],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "text": "Светлячок пойман на пасеке."
+        }
+      ],
+      "bag": []
+    },
+    {
+      "id": "fb366d42-2a6c-460f-8dc2-b578a389d838",
+      "ownerId": "12722057-8b71-4897-918c-50344080bd63",
+      "name": "Люмен",
+      "caught": "2026-12-03",
+      "portrait": "https://raven-hd.github.io/growables/fireflies/assets/fly_0.webp",
+      "kind": "neutral",
+      "works": [],
+      "transitions": [],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "text": "Светлячок пойман на пасеке."
+        }
+      ],
+      "bag": []
+    },
+    {
+      "id": "0f13bb53-b191-445c-b7ac-0b7528f1861a",
+      "ownerId": "917a3522-e619-4383-8dd9-9f2ef325bf62",
+      "name": "Фло",
+      "caught": "2026-12-03",
+      "portrait": "https://raven-hd.github.io/growables/fireflies/assets/fly_0.webp",
+      "kind": "neutral",
+      "works": [],
+      "transitions": [],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "text": "Светлячок пойман на пасеке."
+        }
+      ],
+      "bag": []
+    },
+    {
+      "id": "f3931b0e-7bf9-4458-9e87-8bfe409cfdb9",
+      "ownerId": "917a3522-e619-4383-8dd9-9f2ef325bf62",
+      "name": "Лайт",
+      "caught": "2026-12-03",
+      "portrait": "https://raven-hd.github.io/growables/fireflies/assets/fly_0.webp",
+      "kind": "neutral",
+      "works": [],
+      "transitions": [],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "text": "Светлячок пойман на пасеке."
+        }
+      ],
+      "bag": []
+    },
+    {
+      "id": "621aae5e-00aa-4383-ab44-e2acaa77e0b2",
+      "ownerId": "6dc8b693-76e1-49bb-8088-7dc42a44cb9d",
+      "name": "Жужа",
+      "caught": "2026-12-03",
+      "portrait": "https://raven-hd.github.io/growables/fireflies/assets/fly_0.webp",
+      "kind": "neutral",
+      "works": [],
+      "transitions": [],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "text": "Светлячок пойман на пасеке."
+        }
+      ],
+      "bag": []
+    },
+    {
+      "id": "58bccb51-0a62-4436-9bea-ab063d72179f",
+      "ownerId": "917a3522-e619-4383-8dd9-9f2ef325bf62",
+      "name": "Know",
+      "caught": "2026-12-03",
+      "portrait": "https://raven-hd.github.io/growables/fireflies/assets/fly_0.webp",
+      "kind": "neutral",
+      "works": [],
+      "transitions": [],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "text": "Светлячок пойман на пасеке."
+        }
+      ],
+      "bag": []
+    },
+    {
+      "id": "89001b8a-1de9-45aa-bf3e-552d076a385e",
+      "ownerId": "f3d7f215-8675-4438-9317-11afeb2c85ca",
+      "name": "Пряникс",
+      "caught": "2026-12-03",
+      "portrait": "https://raven-hd.github.io/growables/fireflies/assets/fly_0.webp",
+      "kind": "neutral",
+      "works": [],
+      "transitions": [],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "text": "Светлячок пойман на пасеке."
+        }
+      ],
+      "bag": []
+    },
+    {
+      "id": "e6fd4fcf-7e06-43bb-8c22-0028bdb28daf",
+      "ownerId": "849a2972-a35f-4cb0-b4ab-8b376bb40678",
+      "name": "Лин-лин",
+      "caught": "2026-12-03",
+      "portrait": "https://raven-hd.github.io/growables/fireflies/assets/fly_0.webp",
+      "kind": "neutral",
+      "works": [],
+      "transitions": [],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "text": "Светлячок пойман на пасеке."
+        }
+      ],
+      "bag": []
+    },
+    {
+      "id": "7a26b0a8-8f6a-4370-be0e-e72789a298c4",
+      "ownerId": "f6bc5374-ae29-4edf-b2c6-79b0ec0805a2",
+      "name": "Биба",
+      "caught": "2026-12-03",
+      "portrait": "https://raven-hd.github.io/growables/fireflies/assets/fly_0.webp",
+      "kind": "neutral",
+      "works": [],
+      "transitions": [],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "text": "Светлячок пойман на пасеке."
+        }
+      ],
+      "bag": []
+    },
+    {
+      "id": "2ff30ed1-546d-4667-8b4f-7ec771e0987d",
+      "ownerId": "329e43ac-da66-4237-bc1a-7eb4edd3c2e8",
+      "name": "Солли",
+      "caught": "2026-12-03",
+      "portrait": "https://raven-hd.github.io/growables/fireflies/assets/fly_0.webp",
+      "kind": "neutral",
+      "works": [],
+      "transitions": [],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "text": "Светлячок пойман на пасеке."
+        }
+      ],
+      "bag": []
+    },
+    {
+      "id": "b0296b1b-880e-4fc9-8c11-c42dee074d89",
+      "ownerId": "93274f6b-2073-48d3-92a6-97f27b7e4be8",
+      "name": "Светозар",
+      "caught": "2026-12-03",
+      "portrait": "https://raven-hd.github.io/growables/fireflies/assets/fly_0.webp",
+      "kind": "neutral",
+      "works": [],
+      "transitions": [],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "text": "Светлячок пойман на пасеке."
+        }
+      ],
+      "bag": []
+    },
+    {
+      "id": "39136f58-da87-4686-bbbf-4e78210ec14f",
+      "ownerId": "2351b77b-dbde-4717-abd6-a20314aa86a0",
+      "name": "Козинак",
+      "caught": "2026-12-03",
+      "portrait": "https://raven-hd.github.io/growables/fireflies/assets/fly_0.webp",
+      "kind": "neutral",
+      "works": [],
+      "transitions": [],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "text": "Светлячок пойман на пасеке."
+        }
+      ],
+      "bag": []
+    }
+  ]
+}
