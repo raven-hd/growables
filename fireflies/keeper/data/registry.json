@@ -367,15 +367,44 @@
       "ownerId": "a7e5e30f-9e6d-4276-9a01-260b4a9b7b0e",
       "name": "Леголас",
       "caught": "2026-12-04",
-      "portrait": "https://raven-hd.github.io/growables/fireflies/assets/fly_0.webp",
+      "portrait": "https://raven-hd.github.io/growables/fireflies/assets/small/III/ff_sage.webp",
       "initialPortrait": "https://raven-hd.github.io/growables/fireflies/assets/fly_0.webp",
-      "kind": "neutral",
-      "works": [],
-      "transitions": [],
+      "kind": "garden",
+      "works": [
+        {
+          "id": "5b874e23-48a5-4f5f-affd-d28eda23c724",
+          "stage": 0,
+          "task": 0,
+          "date": "2026-12-04",
+          "link": "https://rave.dhog.org/viewtopic.php?p=42081#p42081",
+          "norm": "https://rave.dhog.org/post/42081"
+        }
+      ],
+      "transitions": [
+        {
+          "stage": 1,
+          "date": "2026-12-04"
+        }
+      ],
       "history": [
         {
           "date": "2026-12-04",
           "text": "Светлячок пойман на пасеке."
+        },
+        {
+          "date": "2026-12-04",
+          "text": "Определена разновидность: Житель сада.",
+          "type": "kind"
+        },
+        {
+          "date": "2026-12-04",
+          "text": "Принято: РПГ-пост об уходе за цветком или фруктом в саду. От 1000 знаков.",
+          "workId": "5b874e23-48a5-4f5f-affd-d28eda23c724"
+        },
+        {
+          "date": "2026-12-04",
+          "text": "Завершена I стадия.",
+          "transition": 1
         }
       ],
       "bag": []
