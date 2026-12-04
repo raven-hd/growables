@@ -11,7 +11,7 @@
       "id": "917a3522-e619-4383-8dd9-9f2ef325bf62",
       "name": "Хелена Кейн",
       "profile": "",
-      "post": ""
+      "post": "https://rave.dhog.org/viewtopic.php?p=42060#p42060"
     },
     {
       "id": "12722057-8b71-4897-918c-50344080bd63",
@@ -60,6 +60,18 @@
       "name": "Кевин Хоукинс",
       "profile": "",
       "post": ""
+    },
+    {
+      "id": "ac7ab865-13e3-4756-b8a8-31af89f2dd19",
+      "name": "Амилия Лиссаранд",
+      "profile": "",
+      "post": ""
+    },
+    {
+      "id": "a7e5e30f-9e6d-4276-9a01-260b4a9b7b0e",
+      "name": "Gabriela Garcia-de-Nile",
+      "profile": "",
+      "post": ""
     }
   ],
   "pets": [
@@ -69,13 +81,42 @@
       "name": "Рэй",
       "caught": "2026-12-03",
       "portrait": "https://raven-hd.github.io/growables/fireflies/assets/fly_0.webp",
-      "kind": "neutral",
-      "works": [],
-      "transitions": [],
+      "kind": "astronomer",
+      "works": [
+        {
+          "id": "2c3bbedd-03b8-4c03-a05a-b2c217fcbc2f",
+          "stage": 0,
+          "task": 0,
+          "date": "2026-12-03",
+          "link": "https://rave.dhog.org/viewtopic.php?p=42067#p42067",
+          "norm": "https://rave.dhog.org/post/42067"
+        }
+      ],
+      "transitions": [
+        {
+          "stage": 1,
+          "date": "2026-12-03"
+        }
+      ],
       "history": [
         {
           "date": "2026-12-03",
           "text": "Светлячок пойман на пасеке."
+        },
+        {
+          "date": "2026-12-03",
+          "text": "Определена разновидность: Астроном.",
+          "type": "kind"
+        },
+        {
+          "date": "2026-12-03",
+          "text": "Принято: Напишите ДЗ по астрономии или астрологии.",
+          "workId": "2c3bbedd-03b8-4c03-a05a-b2c217fcbc2f"
+        },
+        {
+          "date": "2026-12-03",
+          "text": "Завершена I стадия.",
+          "transition": 1
         }
       ],
       "bag": []
@@ -279,6 +320,42 @@
       "history": [
         {
           "date": "2026-12-03",
+          "text": "Светлячок пойман на пасеке."
+        }
+      ],
+      "bag": []
+    },
+    {
+      "id": "900613ad-75ee-4167-a912-40bbfa05d6be",
+      "ownerId": "ac7ab865-13e3-4756-b8a8-31af89f2dd19",
+      "name": "Сириус",
+      "caught": "2026-12-04",
+      "portrait": "https://raven-hd.github.io/growables/fireflies/assets/fly_0.webp",
+      "initialPortrait": "https://raven-hd.github.io/growables/fireflies/assets/fly_0.webp",
+      "kind": "neutral",
+      "works": [],
+      "transitions": [],
+      "history": [
+        {
+          "date": "2026-12-04",
+          "text": "Светлячок пойман на пасеке."
+        }
+      ],
+      "bag": []
+    },
+    {
+      "id": "53f6ac8c-786a-4511-9a62-c4f82fae8731",
+      "ownerId": "a7e5e30f-9e6d-4276-9a01-260b4a9b7b0e",
+      "name": "Леголас",
+      "caught": "2026-12-04",
+      "portrait": "https://raven-hd.github.io/growables/fireflies/assets/fly_0.webp",
+      "initialPortrait": "https://raven-hd.github.io/growables/fireflies/assets/fly_0.webp",
+      "kind": "neutral",
+      "works": [],
+      "transitions": [],
+      "history": [
+        {
+          "date": "2026-12-04",
           "text": "Светлячок пойман на пасеке."
         }
       ],
