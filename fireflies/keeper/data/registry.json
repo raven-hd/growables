@@ -78,6 +78,12 @@
       "name": "Камилка Копилка",
       "profile": "",
       "post": "https://rave.dhog.org/viewtopic.php?p=42084#p42084"
+    },
+    {
+      "id": "72a949be-6138-4e37-85f4-4ff53dff2a8e",
+      "name": "Лина Скотт",
+      "profile": "",
+      "post": "https://rave.dhog.org/viewtopic.php?p=42087#p42087"
     }
   ],
   "pets": [
@@ -474,6 +480,24 @@
       "id": "961fdfff-df2c-4ff4-9d5c-e109794c1419",
       "ownerId": "8153899e-689f-48f9-9f01-71c1dd4a587d",
       "name": "Неофея",
+      "caught": "2026-12-05",
+      "portrait": "https://raven-hd.github.io/growables/fireflies/assets/fly_0.webp",
+      "initialPortrait": "https://raven-hd.github.io/growables/fireflies/assets/fly_0.webp",
+      "kind": "neutral",
+      "works": [],
+      "transitions": [],
+      "history": [
+        {
+          "date": "2026-12-05",
+          "text": "Светлячок пойман на пасеке."
+        }
+      ],
+      "bag": []
+    },
+    {
+      "id": "5555592a-0a94-41b0-ab4c-b48faa60dada",
+      "ownerId": "72a949be-6138-4e37-85f4-4ff53dff2a8e",
+      "name": "Виви",
       "caught": "2026-12-05",
       "portrait": "https://raven-hd.github.io/growables/fireflies/assets/fly_0.webp",
       "initialPortrait": "https://raven-hd.github.io/growables/fireflies/assets/fly_0.webp",
