@@ -501,13 +501,32 @@
       "caught": "2026-12-05",
       "portrait": "https://raven-hd.github.io/growables/fireflies/assets/fly_0.webp",
       "initialPortrait": "https://raven-hd.github.io/growables/fireflies/assets/fly_0.webp",
-      "kind": "neutral",
-      "works": [],
+      "kind": "fairytale",
+      "works": [
+        {
+          "id": "dfa3c95a-6eb2-4f1f-865f-3f4cfbdfec17",
+          "stage": 0,
+          "task": 0,
+          "date": "2026-12-06",
+          "link": "https://rave.dhog.org/viewtopic.php?p=42090#p42090",
+          "norm": "https://rave.dhog.org/post/42090"
+        }
+      ],
       "transitions": [],
       "history": [
         {
           "date": "2026-12-05",
           "text": "Светлячок пойман на пасеке."
+        },
+        {
+          "date": "2026-12-06",
+          "text": "Определена разновидность: Сказочный.",
+          "type": "kind"
+        },
+        {
+          "date": "2026-12-06",
+          "text": "Принято: Напишите отзыв в Литературный клуб.",
+          "workId": "dfa3c95a-6eb2-4f1f-865f-3f4cfbdfec17"
         }
       ],
       "bag": []
