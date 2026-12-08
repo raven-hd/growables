@@ -510,9 +510,22 @@
           "date": "2026-12-06",
           "link": "https://rave.dhog.org/viewtopic.php?p=42090#p42090",
           "norm": "https://rave.dhog.org/post/42090"
+        },
+        {
+          "id": "48e45870-e235-458a-8147-50cabcb20259",
+          "stage": 0,
+          "task": 1,
+          "date": "2026-12-07",
+          "link": "https://rave.dhog.org/viewtopic.php?p=42093#p42093",
+          "norm": "https://rave.dhog.org/post/42093"
         }
       ],
-      "transitions": [],
+      "transitions": [
+        {
+          "stage": 1,
+          "date": "2026-12-07"
+        }
+      ],
       "history": [
         {
           "date": "2026-12-05",
@@ -527,6 +540,16 @@
           "date": "2026-12-06",
           "text": "Принято: Напишите отзыв в Литературный клуб.",
           "workId": "dfa3c95a-6eb2-4f1f-865f-3f4cfbdfec17"
+        },
+        {
+          "date": "2026-12-07",
+          "text": "Принято: Напишите РПГ-пост от 1000 знаков в комнату с книжными полками.",
+          "workId": "48e45870-e235-458a-8147-50cabcb20259"
+        },
+        {
+          "date": "2026-12-07",
+          "text": "Завершена I стадия.",
+          "transition": 1
         }
       ],
       "bag": []
