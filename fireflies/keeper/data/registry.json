@@ -518,11 +518,47 @@
           "date": "2026-12-07",
           "link": "https://rave.dhog.org/viewtopic.php?p=42093#p42093",
           "norm": "https://rave.dhog.org/post/42093"
+        },
+        {
+          "id": "ce2240e7-eadf-400e-9ee3-f325c37863dd",
+          "stage": 1,
+          "task": 0,
+          "date": "2026-12-07",
+          "link": "https://rave.dhog.org/viewtopic.php?p=42095#p42095",
+          "norm": "https://rave.dhog.org/post/42095"
+        },
+        {
+          "id": "415934a0-3d88-40f7-98e6-f0e500a2e02e",
+          "stage": 1,
+          "task": 1,
+          "date": "2026-12-07",
+          "link": "",
+          "norm": ""
+        },
+        {
+          "id": "1625369d-7980-498e-9109-d85253f29fc3",
+          "stage": 1,
+          "task": 1,
+          "date": "2026-12-07",
+          "link": "",
+          "norm": ""
+        },
+        {
+          "id": "a9ffe378-353b-4c41-a85d-ce39e4a83d91",
+          "stage": 1,
+          "task": 1,
+          "date": "2026-12-07",
+          "link": "",
+          "norm": ""
         }
       ],
       "transitions": [
         {
           "stage": 1,
+          "date": "2026-12-07"
+        },
+        {
+          "stage": 2,
           "date": "2026-12-07"
         }
       ],
@@ -550,6 +586,31 @@
           "date": "2026-12-07",
           "text": "Завершена I стадия.",
           "transition": 1
+        },
+        {
+          "date": "2026-12-07",
+          "text": "Принято: Расскажите сказку в комнате сказок.",
+          "workId": "ce2240e7-eadf-400e-9ee3-f325c37863dd"
+        },
+        {
+          "date": "2026-12-07",
+          "text": "Принято: Напишите 3 дифирамба.",
+          "workId": "415934a0-3d88-40f7-98e6-f0e500a2e02e"
+        },
+        {
+          "date": "2026-12-07",
+          "text": "Принято: Напишите 3 дифирамба.",
+          "workId": "1625369d-7980-498e-9109-d85253f29fc3"
+        },
+        {
+          "date": "2026-12-07",
+          "text": "Принято: Напишите 3 дифирамба.",
+          "workId": "a9ffe378-353b-4c41-a85d-ce39e4a83d91"
+        },
+        {
+          "date": "2026-12-07",
+          "text": "Завершена II стадия.",
+          "transition": 2
         }
       ],
       "bag": []
