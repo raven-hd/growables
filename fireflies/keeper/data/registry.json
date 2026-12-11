@@ -499,7 +499,7 @@
       "ownerId": "72a949be-6138-4e37-85f4-4ff53dff2a8e",
       "name": "Виви",
       "caught": "2026-12-05",
-      "portrait": "https://raven-hd.github.io/growables/fireflies/assets/medium/III/ff_cornflower.webp",
+      "portrait": "https://raven-hd.github.io/growables/fireflies/assets/large/I/ff_cornflower.webp",
       "initialPortrait": "https://raven-hd.github.io/growables/fireflies/assets/fly_0.webp",
       "kind": "fairytale",
       "works": [
@@ -550,6 +550,62 @@
           "date": "2026-12-07",
           "link": "",
           "norm": ""
+        },
+        {
+          "id": "597fd167-3bd9-4aee-9523-eb8a6af21632",
+          "stage": 2,
+          "task": 0,
+          "date": "2026-12-10",
+          "link": "https://rave.dhog.org/viewtopic.php?p=42109#p42109",
+          "norm": "https://rave.dhog.org/post/42109"
+        },
+        {
+          "id": "5c58dbbe-b77f-44b9-b739-a3e7c82995e6",
+          "stage": 2,
+          "task": 0,
+          "date": "2026-12-10",
+          "link": "",
+          "norm": ""
+        },
+        {
+          "id": "eeb3a120-f023-4bc8-91ae-63683a52a97c",
+          "stage": 2,
+          "task": 0,
+          "date": "2026-12-10",
+          "link": "",
+          "norm": ""
+        },
+        {
+          "id": "57c6e746-eff8-4f9f-9f86-0fce98eca13a",
+          "stage": 2,
+          "task": 1,
+          "date": "2026-12-10",
+          "link": "",
+          "norm": ""
+        },
+        {
+          "id": "59095fac-0e5b-40bd-b430-9085a6fd7aa7",
+          "stage": 2,
+          "task": 2,
+          "date": "2026-12-10",
+          "link": "",
+          "norm": ""
+        },
+        {
+          "id": "b8df5fdf-2712-4cb9-b1c3-acd488d04bd1",
+          "stage": 2,
+          "task": 2,
+          "date": "2026-12-10",
+          "link": "",
+          "norm": ""
+        },
+        {
+          "id": "48358291-ade0-40d1-bd2e-1375a4c4f0f1",
+          "stage": 2,
+          "task": 2,
+          "date": "2026-12-10",
+          "link": "",
+          "norm": ""
         }
       ],
       "transitions": [
@@ -560,6 +616,10 @@
         {
           "stage": 2,
           "date": "2026-12-07"
+        },
+        {
+          "stage": 3,
+          "date": "2026-12-10"
         }
       ],
       "history": [
@@ -611,6 +671,46 @@
           "date": "2026-12-07",
           "text": "Завершена II стадия.",
           "transition": 2
+        },
+        {
+          "date": "2026-12-10",
+          "text": "Принято: Предложите 3 лучшие сказки (по вашему мнению) в Литературный клуб.",
+          "workId": "597fd167-3bd9-4aee-9523-eb8a6af21632"
+        },
+        {
+          "date": "2026-12-10",
+          "text": "Принято: Предложите 3 лучшие сказки (по вашему мнению) в Литературный клуб.",
+          "workId": "5c58dbbe-b77f-44b9-b739-a3e7c82995e6"
+        },
+        {
+          "date": "2026-12-10",
+          "text": "Принято: Предложите 3 лучшие сказки (по вашему мнению) в Литературный клуб.",
+          "workId": "eeb3a120-f023-4bc8-91ae-63683a52a97c"
+        },
+        {
+          "date": "2026-12-10",
+          "text": "Принято: Заполните свой читательский дневник.",
+          "workId": "57c6e746-eff8-4f9f-9f86-0fce98eca13a"
+        },
+        {
+          "date": "2026-12-10",
+          "text": "Принято: Принесите 3 любимые цитаты.",
+          "workId": "59095fac-0e5b-40bd-b430-9085a6fd7aa7"
+        },
+        {
+          "date": "2026-12-10",
+          "text": "Принято: Принесите 3 любимые цитаты.",
+          "workId": "b8df5fdf-2712-4cb9-b1c3-acd488d04bd1"
+        },
+        {
+          "date": "2026-12-10",
+          "text": "Принято: Принесите 3 любимые цитаты.",
+          "workId": "48358291-ade0-40d1-bd2e-1375a4c4f0f1"
+        },
+        {
+          "date": "2026-12-10",
+          "text": "Светлячок полностью выращен.",
+          "transition": 3
         }
       ],
       "bag": []
