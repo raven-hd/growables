@@ -1,0 +1,19 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Роща — диагностика API</title><style>body{font:15px system-ui;color:#292e34;background:#f5f4ef;margin:0;padding:16px}main{max-width:850px;margin:auto}input,button{font:inherit;padding:10px;border:1px solid #aaa;border-radius:6px;box-sizing:border-box}input{width:100%;margin:8px 0}button{background:#344d45;color:white;cursor:pointer;margin:4px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:white;padding:14px;border:1px solid #ddd;border-radius:6px}small{display:block;color:#555}</style><main><h1>Роща · API 4.2.5</h1><p>Только чтение. Игровые данные не изменяются.</p><label>Publishable key<input id="key" type="password" autocomplete="off" placeholder="sb_publishable_…"></label><small>Ключ не сохраняется и не включается в отчет. Не используйте secret или service_role.</small><button id="run">Проверить API</button><button id="copy" disabled>Копировать отчет</button><pre id="out">Готово к проверке.</pre></main><script>
+const $=id=>document.getElementById(id); const base='https://evyxxjncdpvmxulxazxw.supabase.co/rest/v1/';
+let report=[]; const tests=[
+['get_overview',{},j=>j.success===true&&j.data?.game_enabled===false],
+['get_trees',{},j=>j.success===true&&Array.isArray(j.data)],
+['get_tasks',{},j=>j.success===true&&Array.isArray(j.data?.categories)&&Array.isArray(j.data?.friendship_tasks)],
+['get_current_event',{},j=>j.success===true&&Object.hasOwn(j,'data')],
+['get_pet',{p_pet_id:-1},j=>j.success===false&&j.reason==='pet_not_found'],
+['get_owner_pets',{p_owner_id:-1},j=>j.success===true&&Array.isArray(j.data)&&j.data.length===0],
+['get_pet_history',{p_pet_id:-1},j=>j.success===false&&j.reason==='pet_not_found'],
+['get_pet_progress',{p_pet_id:-1},j=>j.success===false&&j.reason==='pet_not_found'],
+['get_pet_history',{p_pet_id:-1,p_limit:101},j=>j.success===false&&j.reason==='invalid_limit']];
+$('run').onclick=async()=>{const key=$('key').value.trim();if(!/^sb_publishable_[A-Za-z0-9_-]+$/.test(key)){$('out').textContent='Нужен только ключ sb_publishable_…';return;} $('run').disabled=true;$('copy').disabled=true;report=[{origin:location.origin,embedded:window.self!==window.top}];const show=()=>$('out').textContent=JSON.stringify(report,null,2);show();
+async function request(path,schema,body,check,name){let status=null;try{const res=await fetch(base+path,{method:body===null?'GET':'POST',headers:{apikey:key,'Accept-Profile':schema,...(body===null?{}:{'Content-Profile':schema,'Content-Type':'application/json'})},...(body===null?{}:{body:JSON.stringify(body)}),signal:AbortSignal.timeout(15000),cache:'no-store'});status=res.status;const j=await res.json();report.push({test:name,http:status,result:check(res,j)?'PASS':'FAIL',detail:res.ok?{success:j.success,reason:j.reason,items:Array.isArray(j.data)?j.data.length:undefined}: {code:j.code,message:j.message}});}catch(e){report.push({test:name,http:status,result:'FAIL',detail:String(e).replaceAll(key,'[redacted]')});}show();}
+for(const [name,args,check] of tests)await request('rpc/'+name,'grove_api',args,(r,j)=>r.ok&&check(j),name+(args.p_limit?' invalid_limit':''));
+await request('pets?select=id&limit=1','grove',null,(r,j)=>[401,403,404,406].includes(r.status),'Закрытая схема: прямое чтение');
+report.push({summary:report.filter(x=>x.result==='PASS').length+'/'+report.filter(x=>x.result).length});show();$('run').disabled=false;$('copy').disabled=false;};
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText($('out').textContent);}catch{const r=document.createRange();r.selectNodeContents($('out'));const s=getSelection();s.removeAllRanges();s.addRange(r);}};
+</script></html>
