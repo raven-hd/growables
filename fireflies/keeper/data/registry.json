@@ -84,6 +84,12 @@
       "name": "Лина Скотт",
       "profile": "",
       "post": "https://rave.dhog.org/viewtopic.php?p=42087#p42087"
+    },
+    {
+      "id": "ec614ef7-058c-4cb7-b558-28976e8f4710",
+      "name": "Элеанор Эшфорд",
+      "profile": "",
+      "post": "https://rave.dhog.org/viewtopic.php?p=42160#p42160"
     }
   ],
   "pets": [
@@ -711,6 +717,24 @@
           "date": "2026-12-10",
           "text": "Светлячок полностью выращен.",
           "transition": 3
+        }
+      ],
+      "bag": []
+    },
+    {
+      "id": "91a70f62-5b4d-45d6-a9fc-2a31bdc5117a",
+      "ownerId": "ec614ef7-058c-4cb7-b558-28976e8f4710",
+      "name": "Анна",
+      "caught": "2026-12-21",
+      "portrait": "https://raven-hd.github.io/growables/fireflies/assets/fly_0.webp",
+      "initialPortrait": "https://raven-hd.github.io/growables/fireflies/assets/fly_0.webp",
+      "kind": "neutral",
+      "works": [],
+      "transitions": [],
+      "history": [
+        {
+          "date": "2026-12-21",
+          "text": "Светлячок пойман на пасеке."
         }
       ],
       "bag": []
