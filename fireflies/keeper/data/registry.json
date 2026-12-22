@@ -752,13 +752,42 @@
       "caught": "2026-12-21",
       "portrait": "https://raven-hd.github.io/growables/fireflies/assets/fly_0.webp",
       "initialPortrait": "https://raven-hd.github.io/growables/fireflies/assets/fly_0.webp",
-      "kind": "neutral",
-      "works": [],
-      "transitions": [],
+      "kind": "garden",
+      "works": [
+        {
+          "id": "9fed1e5b-e2e0-4d76-920f-d8fdb9b2eda1",
+          "stage": 0,
+          "task": 0,
+          "date": "2026-12-22",
+          "link": "https://rave.dhog.org/viewtopic.php?p=42167#p42167",
+          "norm": "https://rave.dhog.org/post/42167"
+        }
+      ],
+      "transitions": [
+        {
+          "stage": 1,
+          "date": "2026-12-22"
+        }
+      ],
       "history": [
         {
           "date": "2026-12-21",
           "text": "Светлячок пойман на пасеке."
+        },
+        {
+          "date": "2026-12-22",
+          "text": "Определена разновидность: Житель сада.",
+          "type": "kind"
+        },
+        {
+          "date": "2026-12-22",
+          "text": "Принято: РПГ-пост об уходе за цветком или фруктом в саду. От 1000 знаков.",
+          "workId": "9fed1e5b-e2e0-4d76-920f-d8fdb9b2eda1"
+        },
+        {
+          "date": "2026-12-22",
+          "text": "Завершена I стадия.",
+          "transition": 1
         }
       ],
       "bag": []
